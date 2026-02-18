@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sri Sakthi | Resume</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f4f6f8;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+
+    section {
+      padding: 30px;
+      margin: 20px;
+      background: white;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Sri Sakthi Kumaresan</h1>
+  <p>Your Job Role</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>Write about yourself.</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <ul>
+    <li>Excel</li>
+    <li>Communication</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email: yourmail@gmail.com</p>
+</section>
+
+</body>
+</html>
